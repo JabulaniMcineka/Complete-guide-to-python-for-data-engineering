@@ -1,0 +1,47 @@
+[
+    {
+        "id": 1,
+        "name": "Jabulani",
+        "role": "Data Engineer",
+        "department": "Data",
+        "skills": ["Python", "SQL", "AWS", "Databricks"],
+        "salary": 45000,
+        "active": true
+    },
+    {
+        "id": 2,
+        "name": "Thandi",
+        "role": "Data Analyst",
+        "department": "Analytics",
+        "skills": ["SQL", "Power BI", "Excel"],
+        "salary": 38000,
+        "active": true
+    },
+    {
+        "id": 3,
+        "name": "Sipho",
+        "role": "Software Developer",
+        "department": "Technology",
+        "skills": ["Python", "Java", "Git"],
+        "salary": 42000,
+        "active": true
+    },
+    {
+        "id": 4,
+        "name": "Lerato",
+        "role": "Data Scientist",
+        "department": "Analytics",
+        "skills": ["Python", "Machine Learning", "SQL"],
+        "salary": 55000,
+        "active": true
+    },
+    {
+        "id": 5,
+        "name": "Mandla",
+        "role": "Database Administrator",
+        "department": "IT",
+        "skills": ["SQL Server", "PostgreSQL", "Linux"],
+        "salary": 47000,
+        "active": false
+    }
+]
